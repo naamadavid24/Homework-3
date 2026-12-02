@@ -1,0 +1,85 @@
+body {
+    text-align: center;
+    background-image:url(pictures/background.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#title {
+  font-size: 50px;
+  color: #d5e1e7;
+  font-family: "Arvo", cursive;
+  text-shadow: 3px 0 #ed7b17
+}
+
+#para1{
+  font-size: 1rem;
+  color: #76530c;
+  font-family: "Arvo", cursive;
+}
+
+.pressed{
+  box-shadow: 0 3px 4px 0 #DBEDF3;
+  opacity: 0.5;
+}
+
+.cat{
+     background-image: url(pictures/cat.jpeg);
+}
+
+.dog{
+     background-image: url(pictures/dog.jpeg);
+}
+
+.tiger{
+     background-image: url(pictures/tiger.jpeg);
+}
+
+.whale{
+     background-image: url(pictures/whale.jpeg);
+}
+
+.bear{
+     background-image: url(pictures/bear.jpeg);
+}
+
+.monkey{
+     background-image: url(pictures/monkey.jpeg);
+}
+
+.human{
+     background-image: url(pictures/human.jpeg);
+}
+
+.set {
+  margin: 10% auto;
+}
+
+.jungle {
+  outline: none;
+  border: 10px solid #0b5144;
+  font-size: 3rem;
+  font-family: 'Arvo', cursive;
+  font-weight: 900;
+  color: #70490b;
+  text-shadow: 3px 0 #DBEDF3;
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  line-height: 1;
+  padding-bottom: 5px;
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
