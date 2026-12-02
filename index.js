@@ -1,6 +1,8 @@
-
-var jungleSound = new Audio("./sounds/jungle1.mp3");
-jungleSound.play();
+// Playing the jungle sound on the first click
+document.addEventListener("click", function() {
+    var jungleSound = new Audio("./sounds/jungle1.mp3");
+    jungleSound.play();
+}, { once: true });
 
 // Creating all buttons array
 var buttons = document.querySelectorAll(".jungle");
